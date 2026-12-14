@@ -21,6 +21,11 @@ All notable changes to MulaCode Free are documented here.
   the user picks one - MulaCode never changes it. Images off.
 
 ### Changed
+- **License aligned with upstream.** The project now uses GNU GPL-3.0-or-later,
+  matching ZeroScript-Free; `LICENSE`, all SPDX headers, and the README badge
+  have been updated.
+- **Removed ZeroScript promotional links.** The README and extension no longer
+  link to the upstream website, Discord, setup videos, or old release notes.
 - **Rebranded to MulaCode.** User-facing names, docs, panel text and bridge
   messages now say MulaCode. The extension folder, internal `zs-`/`ZS` identifiers,
   the in-game memory path and existing links are unchanged so nothing breaks.
@@ -28,9 +33,8 @@ All notable changes to MulaCode Free are documented here.
 - **Project renamed.** Root folder is now `MulaCode-Free` and the extension
   folder is `mulacode-extension`; all path references updated. Historical log
   entries keep their old paths.
-- **License changed to MPL 2.0.** Replaced GPL-3.0 with the Mozilla Public
-  License 2.0 in `LICENSE`, all 21 SPDX headers, and the README badge.
-  `Copyright (c) 2026 MulaCode` kept in the license and source headers.
+- **License changed to MPL 2.0.** This intermediate change was superseded by
+  the GPL-3.0-or-later alignment recorded above.
 - Copyright line added: Copyright (c) 2026 MulaCode.
 
 ### Fixed

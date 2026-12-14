@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SPDX-FileCopyrightText: Copyright (c) 2026 MulaCode
 // core/parser.js - MulaCode command parsing. PURE string logic, zero DOM:
 // the provider extracts a turn's text from the site's DOM; everything here

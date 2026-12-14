@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SPDX-FileCopyrightText: Copyright (c) 2026 MulaCode
 // providers/qwen.js - the Qwen (chat.qwen.ai, Alibaba Cloud) provider.
 // Exports the same ZSProvider interface as providers/deepseek.js and kimi.js;

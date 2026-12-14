@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SPDX-FileCopyrightText: Copyright (c) 2026 MulaCode
 // providers/copilot.js - the GitHub Copilot (github.com/copilot) provider.
 // To DISABLE Copilot, remove its content_scripts entry from manifest.json and

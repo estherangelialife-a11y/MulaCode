@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MPL-2.0 */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* SPDX-FileCopyrightText: Copyright (c) 2026 MulaCode */
 /* overlay.css - MulaCode Free in-page UI. Scoped under #zs-root / .zs-* */
 
@@ -126,7 +126,7 @@ html.zs-light #zs-bar.zs-bar-anchored {
   width: auto;
   /* The card's corner radius is 28px and the bar sits flush with its top edge,
      so the bar's outermost children land inside the corner arc. With the
-     generic 16px padding the Discord button ended up 8px from the card edge and
+     generic 16px padding the action buttons ended up 8px from the card edge and
      7.3px from its top - its top-right corner falls OUTSIDE the rounded rect and
      was being sliced off by the card's `overflow-clip` (measured live). 24px
      puts both ends 16px in from the card edge, which clears the arc with room to
@@ -150,7 +150,7 @@ html.zs-light #zs-bar.zs-bar-anchored {
 
 /* Meta AI's composer card has a large corner radius (rounded-32 = 32px), so the
    full-width anchored bar's left/right ends run under the curve - the brand and
-   the Discord/switch/support icons crowd the rounding. Inset the content by ~the
+   the switch/support icons crowd the rounding. Inset the content by ~the
    radius so both edges clear the corners cleanly. */
 #zs-bar.zs-bar-anchored.zs-prov-meta { padding-left: 30px; padding-right: 30px; }
 
@@ -263,8 +263,8 @@ html.zs-light #zs-unstable {
 }
 #zs-stop[data-state="stopping"]:hover { background: #b45309; }
 
-/* bar controls: one neutral icon-button family (Discord, support, switch) */
-#zs-discord, #zs-support {
+/* bar controls: one neutral icon-button family (support, switch) */
+#zs-support {
   flex: none; width: 28px; height: 28px; padding: 0;
   display: flex; align-items: center; justify-content: center;
   background: rgba(255, 255, 255, 0.06); color: #b8b8bf;
@@ -272,7 +272,7 @@ html.zs-light #zs-unstable {
   cursor: pointer; text-decoration: none;
   transition: background 0.14s ease, color 0.14s ease;
 }
-#zs-discord:hover, #zs-support:hover { background: rgba(255, 255, 255, 0.11); color: #ededf0; }
+#zs-support:hover { background: rgba(255, 255, 255, 0.11); color: #ededf0; }
 
 /* model switcher: names the current AI and opens the panel at Switch AI */
 #zs-switch {
@@ -810,16 +810,6 @@ ol.flex-col-reverse > div.w-full:not(.mx-auto) > .zs-chip {
 }
 .zs-banner-x { background: transparent; color: #a0a0a8; }
 .zs-banner-x:hover { background: rgba(255, 255, 255, 0.06); }
-/* Setup-tutorial link embedded in the bridge-lost banner (styled like a button,
-   sits in the actions row so it never overlaps the alert). */
-.zs-banner-video {
-  flex: 1; padding: 7px; border-radius: 8px; font-size: 12px; font-weight: 600;
-  text-align: center; text-decoration: none; box-sizing: border-box;
-  background: rgba(255, 255, 255, 0.06); color: #e4e4e8;
-  border: 1px solid rgba(255, 255, 255, 0.1); transition: background 0.13s ease;
-}
-.zs-banner-video:hover { background: rgba(255, 255, 255, 0.11); }
-
 /* ── first-time onboarding card (bridge missing; pinned top-right) ───────── */
 #zs-setup {
   position: fixed;
@@ -877,14 +867,6 @@ ol.flex-col-reverse > div.w-full:not(.mx-auto) > .zs-chip {
   white-space: nowrap; transition: background 0.13s ease;
 }
 #zs-setup-copy:hover { background: rgba(255, 255, 255, 0.15); }
-#zs-setup-video {
-  display: block; margin: 0 15px 10px; padding: 8px; box-sizing: border-box;
-  background: rgba(255, 255, 255, 0.05); color: #e4e4e8;
-  border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px;
-  font-size: 12px; font-weight: 600; text-align: center; text-decoration: none;
-  transition: background 0.13s ease;
-}
-#zs-setup-video:hover { background: rgba(255, 255, 255, 0.09); }
 #zs-setup-dismiss {
   display: block; width: calc(100% - 30px); margin: 0 15px; padding: 8px;
   border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.1);
@@ -968,13 +950,11 @@ html.zs-light #zs-state { color: #4b5563; }
 html.zs-light #zs-state b { color: #4f46e5; }
 html.zs-light #zs-state.zs-state-warn { color: #b91c1c; }
 html.zs-light #zs-bar.tone-active #zs-state b { color: #059669; }
-html.zs-light #zs-discord,
 html.zs-light #zs-support,
 html.zs-light #zs-switch {
   background: rgba(0, 0, 0, 0.05); color: #4b5563;
   border-color: rgba(0, 0, 0, 0.12);
 }
-html.zs-light #zs-discord:hover,
 html.zs-light #zs-support:hover,
 html.zs-light #zs-switch:hover { background: rgba(0, 0, 0, 0.09); color: #1f2430; }
 html.zs-light #zs-action:disabled {

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SPDX-FileCopyrightText: Copyright (c) 2026 MulaCode
 // providers/glm.js - the GLM / Z.ai (chat.z.ai) provider.
 // Exports the same ZSProvider interface as providers/deepseek.js and gemini.js;

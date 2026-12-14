@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright (c) 2026 MulaCode
 # launch_studio_mcp.py
 # ──────────────────────────────────────────────────────────────────────────

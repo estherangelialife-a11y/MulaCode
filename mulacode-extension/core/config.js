@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SPDX-FileCopyrightText: Copyright (c) 2026 MulaCode
 // core/config.js - provider-agnostic constants: app identity, system prompt,
 // feedback strings, tool categorisation. NOTHING in this file may reference a

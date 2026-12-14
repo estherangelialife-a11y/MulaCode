@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SPDX-FileCopyrightText: Copyright (c) 2026 MulaCode
 // providers/duck.js - the Duck.ai (duck.ai) provider.
 // Exports the same ZSProvider interface as the other providers. To DISABLE
